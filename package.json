@@ -1,0 +1,14 @@
+{
+  "name": "mock-api-server",
+  "version": "1.0.0",
+  "description": "A simple mock API server using json-server",
+  "main": "index.js",
+  "scripts": {
+    "start": "json-server --watch db.json --port 3005"
+  },
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "json-server": "^0.17.4"
+  }
+}

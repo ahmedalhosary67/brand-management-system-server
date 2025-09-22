@@ -1,0 +1,305 @@
+{
+  "materials": [
+    {
+      "id": "1",
+      "name": "Shea Butter",
+      "category": "Natural Oil",
+      "price_per_unit": 25,
+      "quantity_in_stock": 200
+    },
+    {
+      "id": "2",
+      "name": "Aloe Vera Gel",
+      "category": "Plant Extract",
+      "price_per_unit": 15,
+      "quantity_in_stock": 500
+    },
+    {
+      "id": "3",
+      "name": "Coconut Oil",
+      "category": "Natural Oil",
+      "price_per_unit": 20,
+      "quantity_in_stock": 300
+    },
+    {
+      "id": "4",
+      "name": "Beeswax",
+      "category": "Wax",
+      "price_per_unit": 18,
+      "quantity_in_stock": 150
+    },
+    {
+      "id": "5",
+      "name": "Rosehip Oil",
+      "category": "Essential Oil",
+      "price_per_unit": 30,
+      "quantity_in_stock": 100
+    }
+  ],
+  "packages": [
+    {
+      "id": "1",
+      "name": "Starter Kit",
+      "products_included": [
+        1,
+        2
+      ],
+      "price": 60
+    },
+    {
+      "id": "2",
+      "name": "Advanced Kit",
+      "products_included": [
+        3,
+        4,
+        5
+      ],
+      "price": 120
+    },
+    {
+      "id": "3",
+      "name": "Complete Care Kit",
+      "products_included": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "price": 170
+    }
+  ],
+  "products": [
+    {
+      "id": "1",
+      "name": "Hair Shampoo 250ml",
+      "description": "Hair Shampoo free from Sulfates and Parabens  - Suitable for all hair types - Enriched with natural ingredients for healthy hair - Dermatologically tested and safe for daily use - Eco-friendly packaging - Cruelty-free product - Made with love and care for your hair and the environment - Experience the difference of natural hair care",
+      "components": [
+        {
+          "material_id": "3",
+          "amount": 20
+        },
+        {
+          "material_id": "5",
+          "amount": 10
+        }
+      ],
+      "image": "./shampoo.jpg",
+      "size": "250ml",
+      "price": 165,
+      "discount": 0.1,
+      "stock": 30,
+      "sold": 0
+    },
+    {
+      "id": "2",
+      "name": "Hair Shampoo 500ml",
+      "description": "Hair Shampoo free from Sulfates and Parabens  - Suitable for all hair types - Enriched with natural ingredients for healthy hair - Dermatologically tested and safe for daily use - Eco-friendly packaging - Cruelty-free product - Made with love and care for your hair and the environment - Experience the difference of natural hair care",
+      "components": [
+        {
+          "material_id": "3",
+          "amount": 20
+        },
+        {
+          "material_id": "5",
+          "amount": 10
+        }
+      ],
+      "image": "./shampoo.jpg",
+      "size": "500ml",
+      "price": 250,
+      "discount": 0.1,
+      "stock": 30,
+      "sold": 0
+    },
+    {
+      "id": "3",
+      "name": "Hair Conditioner 250ml",
+      "description": "Nourishing Hair Conditioner - Sulfate and Paraben Free - Suitable for all hair types - Infused with natural ingredients for soft, manageable hair - Dermatologically tested and safe for daily use - Eco-friendly packaging - Cruelty-free product - Made with love and care for your hair and the environment - Experience the difference of natural hair care",
+      "components": [
+        {
+          "material_id": "2",
+          "amount": 25
+        },
+        {
+          "material_id": "3",
+          "amount": 15
+        }
+      ],
+      "stock": 40,
+      "sold": 30,
+      "image": "./conditioner.jpg",
+      "size": "250ml",
+      "price": 165,
+      "discount": 0.1
+    },
+    {
+      "id": "4",
+      "name": "Hair Conditioner 500ml",
+      "description": "Nourishing Hair Conditioner - Sulfate and Paraben Free - Suitable for all hair types - Infused with natural ingredients for soft, manageable hair - Dermatologically tested and safe for daily use - Eco-friendly packaging - Cruelty-free product - Made with love and care for your hair and the environment - Experience the difference of natural hair care",
+      "components": [
+        {
+          "material_id": "2",
+          "amount": 25
+        },
+        {
+          "material_id": "3",
+          "amount": 15
+        }
+      ],
+      "stock": 40,
+      "sold": 30,
+      "image": "./conditioner.jpg",
+      "size": "500ml",
+      "price": 250,
+      "discount": 0.1
+    },
+    {
+      "id": "5",
+      "name": "Hair Mask 200ml",
+      "description": "Hair Mask - Deep Conditioning Treatment - Sulfate and Paraben Free - Suitable for all hair types - Enriched with natural ingredients for intense hydration and repair - Dermatologically tested and safe for weekly use - Eco-friendly packaging - Cruelty-free product - Made with love and care for your hair and the environment - Experience the difference of natural hair care",
+      "components": [
+        {
+          "material_id": "1",
+          "amount": 10
+        },
+        {
+          "material_id": "3",
+          "amount": 20
+        }
+      ],
+      "stock": 25,
+      "sold": 0,
+      "image": "./mask.jpg",
+      "size": "200ml",
+      "price": 330,
+      "discount": 0.1
+    },
+    {
+      "id": "6",
+      "name": "Hair Cream 100ml",
+      "description": "Hair Cream - Styling and Moisturizing - Sulfate and Paraben Free - Suitable for all hair types - Infused with natural ingredients for frizz control and shine - Dermatologically tested and safe for daily use - Eco-friendly packaging - Cruelty-free product - Made with love and care for your hair and the environment - Experience the difference of natural hair care",
+      "components": [
+        {
+          "material_id": "2",
+          "amount": 20
+        },
+        {
+          "material_id": "5",
+          "amount": 15
+        }
+      ],
+      "stock": 35,
+      "sold": 30,
+      "image": "./cream.jpg",
+      "size": "100ml",
+      "price": 130,
+      "discount": 0.1
+    },
+    {
+      "id": "7",
+      "name": "Hair Cream 200ml",
+      "description": "Hair Cream - Styling and Moisturizing - Sulfate and Paraben Free - Suitable for all hair types - Infused with natural ingredients for frizz control and shine - Dermatologically tested and safe for daily use - Eco-friendly packaging - Cruelty-free product - Made with love and care for your hair and the environment - Experience the difference of natural hair care",
+      "components": [
+        {
+          "material_id": "2",
+          "amount": 20
+        },
+        {
+          "material_id": "5",
+          "amount": 15
+        }
+      ],
+      "stock": 35,
+      "sold": 30,
+      "image": "./cream.jpg",
+      "size": "200ml",
+      "price": 220,
+      "discount": 0.1
+    },
+    {
+      "id": "8",
+      "name": "Hair Growth Oil 30ml",
+      "description": "Hair Growth Oil - Promotes Healthy Hair Growth",
+      "components": [
+        {
+          "material_id": "3",
+          "amount": 30
+        },
+        {
+          "material_id": "5",
+          "amount": 20
+        }
+      ],
+      "stock": 50,
+      "sold": 30,
+      "image": "./growth.jpg",
+      "size": "30ml",
+      "price": 155,
+      "discount": 0.1
+    },
+    {
+      "id": "9",
+      "name": "Hair Serum 120ml",
+      "description": "Hair Serum - Smooths and Adds Shine",
+      "components": [
+        {
+          "material_id": "3",
+          "amount": 30
+        },
+        {
+          "material_id": "5",
+          "amount": 20
+        }
+      ],
+      "stock": 50,
+      "sold": 30,
+      "image": "./serum.jpg",
+      "size": "120ml",
+      "price": 260,
+      "discount": 0.1
+    },
+    {
+      "id": "10",
+      "name": "Hair Serum 50ml",
+      "description": "Hair Serum - Smooths and Adds Shine - Travel Size - airless Pump Bottle for Easy Application - Perfect for On-the-Go Use",
+      "components": [
+        {
+          "material_id": "3",
+          "amount": 30
+        },
+        {
+          "material_id": "5",
+          "amount": 20
+        }
+      ],
+      "stock": 50,
+      "sold": 30,
+      "image": "./serum.jpg",
+      "size": "50ml",
+      "price": 200,
+      "discount": 0.1
+    },
+    {
+      "id": "11",
+      "name": "Deodrant 50ml",
+      "description": "Deodrant - Long-lasting Freshness and Odor Protection - Suitable for All Skin Types - Infused with Natural Ingredients for Gentle Care - Dermatologically Tested and Safe for Daily Use - Eco-friendly Packaging - Cruelty-free Product - Made with Love and Care for Your Skin and the Environment",
+      "components": [
+        {
+          "material_id": "3",
+          "amount": 30
+        },
+        {
+          "material_id": "5",
+          "amount": 20
+        }
+      ],
+      "stock": 50,
+      "sold": 30,
+      "image": "./deodorant.jpg",
+      "size": "50ml",
+      "price": 150,
+      "discount": 0.1
+    }
+  ]
+}
