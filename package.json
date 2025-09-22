@@ -4,7 +4,7 @@
   "description": "A simple mock API server using json-server",
   "main": "index.js",
   "scripts": {
-    "start": "json-server --watch db.json --port 3005"
+    "start": "json-server --host 0.0.0.0 --watch data.json --port $PORT"
   },
   "author": "Your Name",
   "license": "MIT",
